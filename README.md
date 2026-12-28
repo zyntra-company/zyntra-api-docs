@@ -1,23 +1,26 @@
-
-
 # 🚀 Zyntra API — Documentação Oficial
 
 API REST multifuncional com **741 rotas registradas**, reunindo Inteligência Artificial, Downloads & Mídia, Canvas & Imagens, Consultas Públicas, Buscas, Games & Perfis, Ferramentas e Dev Tools.
 
-- **Base URL:** `https://zyntra-api-eosin.vercel.app`
-- **Status / Painel:** https://zyntra-api-eosin.vercel.app/
-- **Documentação Interativa:** https://zyntra-api-eosin.vercel.app/docs
-- **Resumo para IAs (`llms.txt`):** https://zyntra-api-eosin.vercel.app/llms.txt
-- **Users Agente:** https://zyntra-api-eosin.vercel.app/robots.txt
-- **Sitemap:** https://zyntra-api-eosin.vercel.app/sitemap.xml
-- **Especificação OpenAPI:** https://zyntra-api-eosin.vercel.app/openapi.json
+## 🔗 Links e Recursos
 
+| Recurso | URL |
+| --- | --- |
+| **Base URL** | `https://zyntra-api-eosin.vercel.app` |
+| **Status / Painel** | https://zyntra-api-eosin.vercel.app/ |
+| **Documentação Interativa** | https://zyntra-api-eosin.vercel.app/docs |
+| **Resumo para IAs (`llms.txt`)** | https://zyntra-api-eosin.vercel.app/llms.txt |
+| **Regras para Crawlers (`robots.txt`)** | https://zyntra-api-eosin.vercel.app/robots.txt |
+| **Sitemap** | https://zyntra-api-eosin.vercel.app/sitemap.xml |
+| **SDK Oficial (Node.js)** | https://www.npmjs.com/package/@zyntra-company/zyntra-api |
+| **Especificação OpenAPI** | https://zyntra-api-eosin.vercel.app/openapi.json |
+| **Lista Completa de Endpoints** | [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md) |
 
 ---
 
 ## 🔐 Autenticação
 
-As requisições autenticadas aceitam a chave de API via header (use sempre sua própria chave, nunca exponha chaves reais em repositórios públicos):
+As requisições autenticadas aceitam a chave de API via header (use sempre sua própria chave; nunca exponha chaves reais em repositórios públicos):
 
 - **Header `x-api-key`:** `x-api-key: zyn_SUA_API_KEY`
 - **Header `Authorization`:** `Authorization: Bearer zyn_SUA_API_KEY`
@@ -26,11 +29,18 @@ As requisições autenticadas aceitam a chave de API via header (use sempre sua 
 
 ## ⚡ Exemplos Rápidos
 
-### cURL
+### cURL (`x-api-key`)
+
 ```bash
 curl "[https://zyntra-api-eosin.vercel.app/v1/ai/chat?prompt=Ola](https://zyntra-api-eosin.vercel.app/v1/ai/chat?prompt=Ola)" \
   -H "x-api-key: zyn_SUA_API_KEY"
+```
 
+### cURL (`Authorization: Bearer`)
+
+```bash
+curl "[https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5](https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5)" \
+  -H "Authorization: Bearer zyn_SUA_API_KEY"
 ```
 
 ### JavaScript / Node.js (`fetch`)
@@ -46,28 +56,23 @@ const res = await fetch(`${baseUrl}/v1/consultas/cep?cep=01001000`, {
 
 const data = await res.json();
 console.log(data);
-
 ```
 
-### Com `Authorization: Bearer`
+---
 
-```bash
-curl "[https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5](https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5)" \
-  -H "Authorization: Bearer zyn_SUA_API_KEY"
-
-```
-
-📦 SDK Oficial (Node.js)
+## 📦 SDK Oficial (Node.js)
 
 Instale o pacote oficial da Zyntra API via npm para integrar qualquer uma das 741 rotas no seu projeto Node.js:
-bash
+
+```bash
 npm install @zyntra-company/zyntra-api
-Use o código com cuidado.
-• Pacote no npm: https://www.npmjs.com/package/@zyntra-company/zyntra-api
+```
 
-Uso Básico com o SDK
+- **Pacote no npm:** https://www.npmjs.com/package/@zyntra-company/zyntra-api
 
-javascript
+### Uso Básico com o SDK
+
+```javascript
 import { ZyntraAPI } from '@zyntra-company/zyntra-api';
 
 const zyntra = new ZyntraAPI('zyn_SUA_API_KEY');
@@ -79,14 +84,14 @@ console.log(cep);
 // Exemplo 2: Chat com IA (GET)
 const resposta = await zyntra.get('/v1/ai/chat', { prompt: 'Olá, Zyntra!' });
 console.log(resposta);
-Use o código com cuidado.
+```
 
 ---
 
 ## 📚 Categorias e Endpoints (741 rotas)
 
 | Categoria | Rotas | Descrição |
-| --- | --- | --- |
+| --- | :---: | --- |
 | **Inteligência Artificial** | 29 | Chat, geração de texto, resumo, tradução, código, imagens e síntese de voz (TTS). |
 | **Downloads & Mídia** | 42 | Processamento e consulta de mídia e arquivos (YouTube, TikTok, Instagram, MediaFire, HappyMod). |
 | **Canvas & Imagens** | 299 | Geração e composição de logos estilizadas, banners, cards animados, figurinhas e recursos visuais. |
@@ -103,19 +108,19 @@ Use o código com cuidado.
 Ao gerar integrações com a **Zyntra API**, siga estas convenções:
 
 1. Utilize sempre a base URL `https://zyntra-api-eosin.vercel.app`.
-2. Envie a autenticação no header `x-api-key: zyn_...` ou `Authorization: Bearer zyn_...`.
-3. Parâmetros marcados com `*` na documentação completa são **obrigatórios**.
-4. Consulte a lista detalhada de todos os 741 endpoints no arquivo [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md) (ou na tabela completa do repositório).
-5. Rotas com múltiplos aliases aceitam qualquer um dos nomes listados na coluna **Parâmetros** (ex.: `prompt`, `q` ou `text`).
+2. Prefira consultar o [`openapi.json`](https://zyntra-api-eosin.vercel.app/openapi.json) ou o [`llms.txt`](https://zyntra-api-eosin.vercel.app/llms.txt) para leitura automatizada e estruturada.
+3. Envie a autenticação no header `x-api-key: zyn_...` ou `Authorization: Bearer zyn_...`.
+4. Parâmetros marcados com `*` na documentação completa são **obrigatórios**.
+5. Consulte a lista detalhada de todos os 741 endpoints no arquivo [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md).
+6. Rotas com múltiplos aliases aceitam qualquer um dos nomes listados na coluna **Parâmetros** (ex.: `prompt`, `q` ou `text`).
 
 ---
 
 ## ⚠️ Uso Responsável
 
-* Não versione nem compartilhe chaves `zyn_...` em código público.
-* Respeite os termos de uso das plataformas e os direitos aplicáveis ao consumir rotas de mídia, downloads e consultas.
+- Não versione nem compartilhe chaves `zyn_...` em código público.
+- Respeite os termos de uso das plataformas e os direitos aplicáveis ao consumir rotas de mídia, downloads e consultas.
 
 ---
 
 Feito com ❤️ para desenvolvedores e agentes de IA.
-
