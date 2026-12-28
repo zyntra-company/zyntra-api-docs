@@ -6,6 +6,10 @@ API REST multifuncional com **741 rotas registradas**, reunindo Inteligência Ar
 
 - **Base URL:** `https://zyntra-api-eosin.vercel.app`
 - **Status / Painel:** https://zyntra-api-eosin.vercel.app/
+- **Documentação Interativa:** https://zyntra-api-eosin.vercel.app/docs
+- **Resumo para IAs (`llms.txt`):** https://zyntra-api-eosin.vercel.app/llms.txt
+- **Especificação OpenAPI:** https://zyntra-api-eosin.vercel.app/openapi.json
+
 
 ---
 
