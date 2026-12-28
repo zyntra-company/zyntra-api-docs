@@ -18,6 +18,7 @@ API REST multifuncional com **741 rotas registradas**, reunindo Inteligência Ar
 | **SDK Oficial (Python / PyPI)** | https://pypi.org/project/zyntra-api/1.0.0/ |
 | **Servidor MCP Oficial** | https://www.npmjs.com/package/@zyntra-company/mcp-server |
 | **Documentação MCP SERVER** | https://github.com/zyntra-company/zyntra-mcp-server.git |
+| **Documentação SKD Python** | https://github.com/zyntra-company/zyntra-api-python-sdk.git |
 | **Lista Completa de Endpoints** | [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md) |
 
 ---
