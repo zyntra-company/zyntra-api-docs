@@ -10,10 +10,12 @@ API REST multifuncional com **741 rotas registradas**, reunindo Inteligência Ar
 | **Status / Painel** | https://zyntra-api-eosin.vercel.app/ |
 | **Documentação Interativa** | https://zyntra-api-eosin.vercel.app/docs |
 | **Resumo para IAs (`llms.txt`)** | https://zyntra-api-eosin.vercel.app/llms.txt |
+| **Documentação Completa para IAs (`llms-full.txt`)** | https://zyntra-api-eosin.vercel.app/llms-full.txt |
 | **Regras para Crawlers (`robots.txt`)** | https://zyntra-api-eosin.vercel.app/robots.txt |
 | **Sitemap** | https://zyntra-api-eosin.vercel.app/sitemap.xml |
-| **SDK Oficial (Node.js)** | https://www.npmjs.com/package/@zyntra-company/zyntra-api |
 | **Especificação OpenAPI** | https://zyntra-api-eosin.vercel.app/openapi.json |
+| **SDK Oficial (Node.js)** | https://www.npmjs.com/package/@zyntra-company/zyntra-api |
+| **Servidor MCP Oficial** | https://www.npmjs.com/package/@zyntra-company/mcp-server |
 | **Lista Completa de Endpoints** | [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md) |
 
 ---
@@ -88,6 +90,20 @@ console.log(resposta);
 
 ---
 
+## 🧠 Servidor MCP (Model Context Protocol)
+
+Conecte a Zyntra API diretamente a clientes e agentes de IA compatíveis com MCP usando o pacote oficial:
+
+```bash
+npm install @zyntra-company/mcp-server
+```
+
+- **Pacote no npm:** https://www.npmjs.com/package/@zyntra-company/mcp-server
+
+Consulte a página do pacote no npm para instruções de configuração, variáveis de ambiente e ferramentas expostas.
+
+---
+
 ## 📚 Categorias e Endpoints (741 rotas)
 
 | Categoria | Rotas | Descrição |
@@ -108,11 +124,12 @@ console.log(resposta);
 Ao gerar integrações com a **Zyntra API**, siga estas convenções:
 
 1. Utilize sempre a base URL `https://zyntra-api-eosin.vercel.app`.
-2. Prefira consultar o [`openapi.json`](https://zyntra-api-eosin.vercel.app/openapi.json) ou o [`llms.txt`](https://zyntra-api-eosin.vercel.app/llms.txt) para leitura automatizada e estruturada.
-3. Envie a autenticação no header `x-api-key: zyn_...` ou `Authorization: Bearer zyn_...`.
-4. Parâmetros marcados com `*` na documentação completa são **obrigatórios**.
-5. Consulte a lista detalhada de todos os 741 endpoints no arquivo [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md).
-6. Rotas com múltiplos aliases aceitam qualquer um dos nomes listados na coluna **Parâmetros** (ex.: `prompt`, `q` ou `text`).
+2. Para integração direta via MCP, utilize o pacote [`@zyntra-company/mcp-server`](https://www.npmjs.com/package/@zyntra-company/mcp-server).
+3. Prefira consultar o [`openapi.json`](https://zyntra-api-eosin.vercel.app/openapi.json), o [`llms.txt`](https://zyntra-api-eosin.vercel.app/llms.txt) (resumo) ou o [`llms-full.txt`](https://zyntra-api-eosin.vercel.app/llms-full.txt) (contexto completo) para leitura automatizada e estruturada.
+4. Envie a autenticação no header `x-api-key: zyn_...` ou `Authorization: Bearer zyn_...`.
+5. Parâmetros marcados com `*` na documentação completa são **obrigatórios**.
+6. Consulte a lista detalhada de todos os 741 endpoints no arquivo [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md).
+7. Rotas com múltiplos aliases aceitam qualquer um dos nomes listados na coluna **Parâmetros** (ex.: `prompt`, `q` ou `text`).
 
 ---
 
@@ -124,3 +141,4 @@ Ao gerar integrações com a **Zyntra API**, siga estas convenções:
 ---
 
 Feito com ❤️ para desenvolvedores e agentes de IA.
+````[cite: 8]
