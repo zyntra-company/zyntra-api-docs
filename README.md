@@ -15,6 +15,7 @@ API REST multifuncional com **741 rotas registradas**, reunindo Inteligência Ar
 | **Sitemap** | https://zyntra-api-eosin.vercel.app/sitemap.xml |
 | **Especificação OpenAPI** | https://zyntra-api-eosin.vercel.app/openapi.json |
 | **SDK Oficial (Node.js)** | https://www.npmjs.com/package/@zyntra-company/zyntra-api |
+| **SDK Oficial (Python / PyPI)** | https://pypi.org/project/zyntra-api/1.0.0/ |
 | **Servidor MCP Oficial** | https://www.npmjs.com/package/@zyntra-company/mcp-server |
 | **Lista Completa de Endpoints** | [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md) |
 
@@ -34,14 +35,14 @@ As requisições autenticadas aceitam a chave de API via header (use sempre sua 
 ### cURL (`x-api-key`)
 
 ```bash
-curl https://zyntra-api-eosin.vercel.app/v1/ai/chat?prompt=Ola \
+curl "https://zyntra-api-eosin.vercel.app/v1/ai/chat?prompt=Ola \
   -H "x-api-key: zyn_SUA_API_KEY"
 ```
 
 ### cURL (`Authorization: Bearer`)
 
 ```bash
-curl https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5 \
+curl "https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5 \
   -H "Authorization: Bearer zyn_SUA_API_KEY"
 ```
 
@@ -72,7 +73,7 @@ npm install @zyntra-company/zyntra-api
 
 - **Pacote no npm:** https://www.npmjs.com/package/@zyntra-company/zyntra-api
 
-### Uso Básico com o SDK
+### Uso Básico com o SDK (Node.js)
 
 ```javascript
 import { ZyntraAPI } from '@zyntra-company/zyntra-api';
@@ -87,6 +88,36 @@ console.log(cep);
 const resposta = await zyntra.get('/v1/ai/chat', { prompt: 'Olá, Zyntra!' });
 console.log(resposta);
 ```
+
+---
+
+## 🐍 SDK Oficial (Python)
+
+Instale o pacote oficial da Zyntra API via `pip` para integrar qualquer uma das 741 rotas no seu projeto Python:
+
+```bash
+pip install zyntra-api
+```
+
+- **Pacote no PyPI:** https://pypi.org/project/zyntra-api/1.0.0/
+
+### Uso Básico com o SDK (Python)
+
+```python
+from zyntra import ZyntraAPI
+
+zyntra = ZyntraAPI("zyn_SUA_API_KEY")
+
+# Exemplo 1: Consulta de CEP (GET)
+cep = zyntra.get("/v1/consultas/cep", params={"cep": "01001000"})
+print(cep)
+
+# Exemplo 2: Chat com IA (GET)
+resposta = zyntra.get("/v1/ai/chat", params={"prompt": "Olá, Zyntra!"})
+print(resposta)
+```
+
+Consulte a página do pacote no PyPI para conferir todos os métodos e exemplos da versão `1.0.0`.
 
 ---
 
@@ -125,11 +156,12 @@ Ao gerar integrações com a **Zyntra API**, siga estas convenções:
 
 1. Utilize sempre a base URL `https://zyntra-api-eosin.vercel.app`.
 2. Para integração direta via MCP, utilize o pacote [`@zyntra-company/mcp-server`](https://www.npmjs.com/package/@zyntra-company/mcp-server).
-3. Prefira consultar o [`openapi.json`](https://zyntra-api-eosin.vercel.app/openapi.json), o [`llms.txt`](https://zyntra-api-eosin.vercel.app/llms.txt) (resumo) ou o [`llms-full.txt`](https://zyntra-api-eosin.vercel.app/llms-full.txt) (contexto completo) para leitura automatizada e estruturada.
-4. Envie a autenticação no header `x-api-key: zyn_...` ou `Authorization: Bearer zyn_...`.
-5. Parâmetros marcados com `*` na documentação completa são **obrigatórios**.
-6. Consulte a lista detalhada de todos os 741 endpoints no arquivo [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md).
-7. Rotas com múltiplos aliases aceitam qualquer um dos nomes listados na coluna **Parâmetros** (ex.: `prompt`, `q` ou `text`).
+3. Para projetos Node.js, utilize o SDK [`@zyntra-company/zyntra-api`](https://www.npmjs.com/package/@zyntra-company/zyntra-api); para Python, utilize o pacote [`zyntra-api`](https://pypi.org/project/zyntra-api/1.0.0/).
+4. Prefira consultar o [`openapi.json`](https://zyntra-api-eosin.vercel.app/openapi.json), o [`llms.txt`](https://zyntra-api-eosin.vercel.app/llms.txt) (resumo) ou o [`llms-full.txt`](https://zyntra-api-eosin.vercel.app/llms-full.txt) (contexto completo) para leitura automatizada e estruturada.
+5. Envie a autenticação no header `x-api-key: zyn_...` ou `Authorization: Bearer zyn_...`.
+6. Parâmetros marcados com `*` na documentação completa são **obrigatórios**.
+7. Consulte a lista detalhada de todos os 741 endpoints no arquivo [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md).
+8. Rotas com múltiplos aliases aceitam qualquer um dos nomes listados na coluna **Parâmetros** (ex.: `prompt`, `q` ou `text`).
 
 ---
 
@@ -141,4 +173,3 @@ Ao gerar integrações com a **Zyntra API**, siga estas convenções:
 ---
 
 Feito com ❤️ para desenvolvedores e agentes de IA.
-````[cite: 8]
