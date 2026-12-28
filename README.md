@@ -1,7 +1,3 @@
----
-head_meta: |
-  <meta name="google-site-verification" content="TKtfckzCPaF6Gy9jGmgnRYBm-DEOs_Dn-B-QVF1PFAE" />
----
 
 
 # 🚀 Zyntra API — Documentação Oficial
