@@ -73,7 +73,7 @@ Ao gerar integrações com a **Zyntra API**, siga estas convenções:
 1. Utilize sempre a base URL `https://zyntra-api-eosin.vercel.app`.
 2. Envie a autenticação no header `x-api-key: zyn_...` ou `Authorization: Bearer zyn_...`.
 3. Parâmetros marcados com `*` na documentação completa são **obrigatórios**.
-4. Consulte a lista detalhada de todos os 741 endpoints no arquivo [`DOCUMENTATION.md`](https://www.google.com/search?q=./DOCUMENTATION.md) (ou na tabela completa do repositório).
+4. Consulte a lista detalhada de todos os 741 endpoints no arquivo [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md) (ou na tabela completa do repositório).
 5. Rotas com múltiplos aliases aceitam qualquer um dos nomes listados na coluna **Parâmetros** (ex.: `prompt`, `q` ou `text`).
 
 ---
