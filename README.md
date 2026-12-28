@@ -57,6 +57,30 @@ curl "[https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5](htt
 
 ```
 
+📦 SDK Oficial (Node.js)
+
+Instale o pacote oficial da Zyntra API via npm para integrar qualquer uma das 741 rotas no seu projeto Node.js:
+bash
+npm install @zyntra-company/zyntra-api
+Use o código com cuidado.
+• Pacote no npm: https://www.npmjs.com/package/@zyntra-company/zyntra-api
+
+Uso Básico com o SDK
+
+javascript
+import { ZyntraAPI } from '@zyntra-company/zyntra-api';
+
+const zyntra = new ZyntraAPI('zyn_SUA_API_KEY');
+
+// Exemplo 1: Consulta de CEP (GET)
+const cep = await zyntra.get('/v1/consultas/cep', { cep: '01001000' });
+console.log(cep);
+
+// Exemplo 2: Chat com IA (GET)
+const resposta = await zyntra.get('/v1/ai/chat', { prompt: 'Olá, Zyntra!' });
+console.log(resposta);
+Use o código com cuidado.
+
 ---
 
 ## 📚 Categorias e Endpoints (741 rotas)
