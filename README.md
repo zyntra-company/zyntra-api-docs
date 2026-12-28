@@ -34,21 +34,21 @@ As requisições autenticadas aceitam a chave de API via header (use sempre sua 
 ### cURL (`x-api-key`)
 
 ```bash
-curl "[https://zyntra-api-eosin.vercel.app/v1/ai/chat?prompt=Ola](https://zyntra-api-eosin.vercel.app/v1/ai/chat?prompt=Ola)" \
+curl https://zyntra-api-eosin.vercel.app/v1/ai/chat?prompt=Ola \
   -H "x-api-key: zyn_SUA_API_KEY"
 ```
 
 ### cURL (`Authorization: Bearer`)
 
 ```bash
-curl "[https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5](https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5)" \
+curl https://zyntra-api-eosin.vercel.app/v1/games/steam/promocoes?limit=5 \
   -H "Authorization: Bearer zyn_SUA_API_KEY"
 ```
 
 ### JavaScript / Node.js (`fetch`)
 
 ```javascript
-const baseUrl = '[https://zyntra-api-eosin.vercel.app](https://zyntra-api-eosin.vercel.app)';
+const baseUrl = 'https://zyntra-api-eosin.vercel.app';
 
 const res = await fetch(`${baseUrl}/v1/consultas/cep?cep=01001000`, {
   headers: {
