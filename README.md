@@ -1,6 +1,6 @@
 # 🚀 Zyntra API — Documentação Oficial
 
-API REST multifuncional com **741 rotas registradas**, reunindo Inteligência Artificial, Downloads & Mídia, Canvas & Imagens, Consultas Públicas, Buscas, Games & Perfis, Ferramentas e Dev Tools.
+API REST multifuncional com **799 rotas registradas**, reunindo Inteligência Artificial, Downloads & Mídia, Canvas & Imagens, Consultas Públicas, Buscas, Games & Perfis, Ferramentas e Dev Tools.
 
 ## 🔗 Links e Recursos
 
@@ -142,9 +142,9 @@ Consulte a página do pacote no npm para instruções de configuração, variáv
 
 | Categoria | Rotas | Descrição |
 | --- | :---: | --- |
-| **Inteligência Artificial** | 29 | Chat, geração de texto, resumo, tradução, código, imagens e síntese de voz (TTS). |
+| **Inteligência Artificial** | 86 | Chat, geração de texto, resumo, tradução, código, imagens e síntese de voz (TTS). |
 | **Downloads & Mídia** | 42 | Processamento e consulta de mídia e arquivos (YouTube, TikTok, Instagram, MediaFire, HappyMod). |
-| **Canvas & Imagens** | 299 | Geração e composição de logos estilizadas, banners, cards animados, figurinhas e recursos visuais. |
+| **Canvas & Imagens** | 300 | Geração e composição de logos estilizadas, banners, cards animados, figurinhas e recursos visuais. |
 | **Consultas** | 38 | Dados públicos e autorizados: CEP, CNPJ, bancos, FIPE, DDD, feriados, ISBN, NCM, placas e taxas. |
 | **Buscas & Pesquisa** | 114 | Pesquisa na web, imagens, repositórios, notícias, bolsa/cripto, clima e scrapers diversos. |
 | **Games & Perfis** | 115 | Jogos, esportes, entretenimento (Steam, Minecraft, Free Fire, Chess.com, Pokémon, animes, filmes, futebol). |
@@ -163,7 +163,7 @@ Ao gerar integrações com a **Zyntra API**, siga estas convenções:
 4. Prefira consultar o [`openapi.json`](https://zyntra-api-eosin.vercel.app/openapi.json), o [`llms.txt`](https://zyntra-api-eosin.vercel.app/llms.txt) (resumo) ou o [`llms-full.txt`](https://zyntra-api-eosin.vercel.app/llms-full.txt) (contexto completo) para leitura automatizada e estruturada.
 5. Envie a autenticação no header `x-api-key: zyn_...` ou `Authorization: Bearer zyn_...`.
 6. Parâmetros marcados com `*` na documentação completa são **obrigatórios**.
-7. Consulte a lista detalhada de todos os 741 endpoints no arquivo [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md).
+7. Consulte a lista detalhada de todos os 799 endpoints no arquivo [`DOCUMENTATION.md`](https://github.com/zyntra-company/zyntra-api-docs/blob/main/DOCUMENTATION.md).
 8. Rotas com múltiplos aliases aceitam qualquer um dos nomes listados na coluna **Parâmetros** (ex.: `prompt`, `q` ou `text`).
 
 ---
